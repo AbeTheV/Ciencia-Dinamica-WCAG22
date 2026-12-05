@@ -1,0 +1,420 @@
+
+/* ==================================================
+   CIENCIA DINÁMICA 2.0
+   Estilos de la plataforma educativa
+   Actividad 7 - WCAG 2.2
+   ================================================== */
+
+
+/* 1. COMPONENTES GENERALES */
+
+.feature-card {
+    border: 1px solid var(--a11y-border);
+    border-radius: 16px;
+    background-color: var(--a11y-bg);
+    color: var(--a11y-text);
+    box-shadow: var(--cd-shadow);
+}
+
+.feature-card .card-body {
+    padding: 28px 20px;
+}
+
+.feature-card h3 {
+    color: var(--a11y-text);
+}
+
+.feature-card p {
+    color: var(--a11y-muted);
+    margin-bottom: 0;
+}
+
+.feature-icon {
+    color: var(--a11y-link);
+    font-size: 2.8rem;
+}
+
+
+/* 2. ENCABEZADOS DE LAS NUEVAS PÁGINAS */
+
+.page-heading {
+    background: linear-gradient(
+        135deg,
+        #141827,
+        #263550
+    );
+
+    color: #ffffff;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.page-heading h1 {
+    font-weight: 800;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+.page-heading p {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #ffffff;
+}
+
+
+/* 3. TARJETAS DE LA PLATAFORMA */
+
+.platform-card {
+    background: var(--a11y-bg);
+    color: var(--a11y-text);
+    border: 1px solid var(--a11y-border);
+    border-radius: 16px;
+    box-shadow: var(--cd-shadow);
+}
+
+.platform-card .card-body {
+    padding: 25px;
+}
+
+.platform-card h2,
+.platform-card h3 {
+    color: var(--a11y-text);
+}
+
+
+/* 4. ENLACES Y CONTROLES */
+
+main a:not(.btn):not(.list-group-item) {
+    color: var(--a11y-link);
+    text-decoration: underline;
+}
+
+.navbar-brand {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.navbar .nav-link {
+    min-height: 44px;
+}
+
+.navbar .btn {
+    text-align: center;
+}
+
+
+/* 5. ADAPTACIÓN A TEXTO AMPLIADO */
+
+html.texto-ampliado .navbar-expand-lg .navbar-collapse {
+    flex-basis: 100%;
+    flex-wrap: wrap;
+}
+
+html.texto-ampliado .navbar-nav {
+    flex-wrap: wrap;
+}
+
+html.texto-ampliado .feature-card {
+    overflow-wrap: anywhere;
+}
+
+html.texto-ampliado .feature-card .card-body {
+    padding: 16px;
+}
+
+
+/* 6. ALTO CONTRASTE */
+
+html.alto-contraste .feature-card,
+html.alto-contraste .platform-card,
+html.alto-contraste .page-heading {
+    background: #000000 !important;
+    color: #ffffff !important;
+    border-color: #ffffff;
+}
+
+html.alto-contraste .feature-icon {
+    color: #ffff00 !important;
+}
+
+
+/* 7. DISEÑO RESPONSIVO */
+
+@media (max-width: 767.98px) {
+
+    .page-heading {
+        padding: 35px 15px;
+    }
+
+    .page-heading h1 {
+        font-size: 1.8rem;
+    }
+
+    .feature-card .card-body,
+    .platform-card .card-body {
+        padding: 20px;
+    }
+
+    .navbar .btn {
+        width: 100%;
+    }
+
+}
+
+
+/* ==================================================
+   8. CATÁLOGO DE CURSOS
+   ================================================== */
+
+.catalog-course {
+    overflow: hidden;
+}
+
+.course-banner {
+    min-height: 160px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+}
+
+.course-banner i {
+    font-size: 3.5rem;
+}
+
+.categoria-digital {
+    background: linear-gradient(
+        135deg, #b74650, #96333d
+    );
+}
+
+.categoria-ia {
+    background: linear-gradient(
+        135deg, #141827, #374d70
+    );
+}
+
+.categoria-innovacion {
+    background: linear-gradient(
+        135deg, #146c63, #217d72
+    );
+}
+
+.course-category {
+    font-size: .85rem;
+    font-weight: 700;
+    color: var(--a11y-link);
+}
+
+.catalog-course .card-body {
+    overflow-wrap: anywhere;
+}
+
+.catalog-course .btn {
+    white-space: normal;
+}
+
+#contadorCursos {
+    color: var(--a11y-text);
+}
+
+html.alto-contraste .course-banner {
+    background: #000000 !important;
+    border-bottom: 2px solid #ffffff;
+}
+
+html.alto-contraste .course-category {
+    color: #ffff00 !important;
+}
+
+html.alto-contraste .page-heading {
+    background: #000000 !important;
+    border-bottom: 1px solid #ffffff;
+}
+
+@media (max-width: 575.98px) {
+
+    .course-banner {
+        min-height: 120px;
+    }
+
+    .course-banner i {
+        font-size: 2.8rem;
+    }
+
+}
+
+/* Facilitar el reajuste del catálogo
+   cuando se amplía el texto */
+
+html.texto-ampliado #catalogoCursos > div {
+    flex: 0 0 100%;
+    width: 100%;
+}
+
+
+/* ==================================================
+   9. INICIO DE SESIÓN
+   ================================================== */
+
+.login-presentation {
+
+    background: linear-gradient(
+        135deg,
+        #141827 0%,
+        #263550 60%,
+        #96333d 100%
+    );
+
+    color: #ffffff;
+
+    border-radius: 20px;
+
+    padding: 55px 40px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    overflow-wrap: anywhere;
+
+}
+
+.login-presentation h2,
+.login-presentation p {
+
+    color: #ffffff !important;
+
+}
+
+.login-presentation li {
+
+    font-size: 1.05rem;
+
+}
+
+.login-body {
+
+    padding: 40px !important;
+
+}
+
+.login-icon {
+
+    color: var(--a11y-link);
+
+    font-size: 3rem;
+
+}
+
+#formularioLogin .form-control {
+
+    min-width: 0;
+
+    border-color: var(--a11y-border);
+
+}
+
+#formularioLogin .input-group {
+
+    flex-wrap: wrap;
+
+}
+
+#mostrarContrasena {
+
+    min-width: 50px;
+
+}
+
+#formularioLogin .invalid-feedback {
+
+    font-size: .9rem;
+
+}
+
+#mensajeLogin:empty {
+
+    display: none;
+
+}
+
+#mensajeLogin {
+
+    overflow-wrap: anywhere;
+
+}
+
+.login-body .alert {
+
+    overflow-wrap: anywhere;
+
+}
+
+html.alto-contraste .login-presentation {
+
+    background: #000000 !important;
+
+    color: #ffffff !important;
+
+    border: 2px solid #ffffff;
+
+}
+
+html.alto-contraste .login-icon {
+
+    color: #ffff00;
+
+}
+
+html.alto-contraste #formularioLogin
+.form-control.is-invalid {
+
+    border: 3px solid #ffff00;
+
+}
+
+html.texto-ampliado .login-presentation,
+
+html.texto-ampliado .login-body {
+
+    padding: 24px !important;
+
+}
+
+html.texto-ampliado main .row > .col-lg-6 {
+
+    flex: 0 0 100%;
+
+    width: 100%;
+
+}
+
+
+/* ADAPTACIÓN A TELÉFONOS MÓVILES */
+
+@media (max-width: 767.98px) {
+
+    .login-presentation {
+
+        padding: 30px 24px;
+
+    }
+
+    .login-presentation .display-6 {
+
+        font-size: 1.8rem;
+
+    }
+
+    .login-body {
+
+        padding: 24px !important;
+
+    }
+
+}

@@ -1,0 +1,575 @@
+
+/* ==================================================
+   CIENCIA DINÁMICA 2.0
+   Sistema global de accesibilidad
+   Actividad 7 - WCAG 2.2
+   ================================================== */
+
+/* 1. VARIABLES GENERALES */
+
+:root {
+    --a11y-bg: #ffffff;
+    --a11y-surface: #f8f9fc;
+    --a11y-text: #283142;
+    --a11y-muted: #526174;
+    --a11y-border: #8793a3;
+    --a11y-link: #96333d;
+    --a11y-focus: #005fcc;
+}
+
+
+/* 2. ADAPTACIÓN GENERAL */
+
+body {
+    background-color: var(--a11y-bg);
+    color: var(--a11y-text);
+}
+
+main {
+    overflow-wrap: break-word;
+}
+
+a:not(.btn):not(.nav-link):not(.navbar-brand) {
+    text-underline-offset: 4px;
+}
+
+.text-secondary,
+.text-muted {
+    color: var(--a11y-muted) !important;
+}
+
+button,
+.btn,
+.form-control,
+.form-select {
+    min-height: 44px;
+}
+
+.btn,
+.nav-link {
+    white-space: normal;
+}
+
+
+/* 3. ENLACE PARA SALTAR AL CONTENIDO */
+
+.skip-link {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 2000;
+    transform: translateY(-200%);
+    padding: 12px 20px;
+    background: #141827;
+    color: #ffffff;
+    border-radius: 6px;
+    font-weight: 700;
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+    color: #ffffff;
+}
+
+
+/* 4. FOCO VISIBLE */
+
+:where(a, button, input, select, textarea,
+       summary, [tabindex]):focus-visible {
+    outline: 3px solid var(--a11y-focus) !important;
+    outline-offset: 4px;
+    box-shadow: 0 0 0 2px #ffffff !important;
+}
+
+:where(a, button, input, select, textarea) {
+    scroll-margin-block: 20px;
+}
+
+main:focus {
+    outline-offset: -4px;
+}
+
+/* Evitar que la navegación fija oculte el foco */
+
+.navbar.sticky-top {
+    position: relative !important;
+}
+
+html {
+    scroll-padding-top: 20px;
+}
+
+
+/* 5. MODO OSCURO */
+
+html[data-bs-theme="dark"] {
+    color-scheme: dark;
+
+    --a11y-bg: #141827;
+    --a11y-surface: #20283a;
+    --a11y-text: #f1f5f9;
+    --a11y-muted: #cbd5e1;
+    --a11y-border: #94a3b8;
+    --a11y-link: #ffb3ba;
+    --a11y-focus: #93c5fd;
+
+    --bs-body-bg: #141827;
+    --bs-body-color: #f1f5f9;
+    --bs-border-color: #64748b;
+}
+
+html[data-bs-theme="dark"] body {
+    background: var(--a11y-bg);
+    color: var(--a11y-text);
+}
+
+html[data-bs-theme="dark"] .card,
+html[data-bs-theme="dark"] .list-group-item,
+html[data-bs-theme="dark"] .modal-content,
+html[data-bs-theme="dark"] .accordion-item,
+html[data-bs-theme="dark"] .accordion-button {
+    background-color: var(--a11y-surface);
+    color: var(--a11y-text);
+    border-color: var(--a11y-border);
+}
+
+html[data-bs-theme="dark"] .bg-light,
+html[data-bs-theme="dark"] #recursos {
+    background: var(--a11y-surface) !important;
+}
+
+html[data-bs-theme="dark"] h1,
+html[data-bs-theme="dark"] h2,
+html[data-bs-theme="dark"] h3,
+html[data-bs-theme="dark"] h4,
+html[data-bs-theme="dark"] h5,
+html[data-bs-theme="dark"] h6,
+html[data-bs-theme="dark"] .card-title,
+html[data-bs-theme="dark"] .form-label {
+    color: var(--a11y-text) !important;
+}
+
+html[data-bs-theme="dark"] .form-control,
+html[data-bs-theme="dark"] .form-select {
+    background-color: #141827;
+    color: #ffffff;
+    border-color: var(--a11y-border);
+}
+
+html[data-bs-theme="dark"] .form-control::placeholder {
+    color: #cbd5e1;
+    opacity: 1;
+}
+
+html[data-bs-theme="dark"] .accordion-button:not(.collapsed) {
+    background-color: #56323c;
+    color: #ffffff;
+}
+
+html[data-bs-theme="dark"] .btn-outline-dark,
+html[data-bs-theme="dark"] .btn-outline-secondary,
+html[data-bs-theme="dark"] .btn-outline-primary {
+    color: #ffffff;
+    border-color: #cbd5e1;
+}
+
+html[data-bs-theme="dark"] .btn-outline-dark:hover,
+html[data-bs-theme="dark"] .btn-outline-secondary:hover,
+html[data-bs-theme="dark"] .btn-outline-primary:hover {
+    background-color: #475569;
+    color: #ffffff;
+}
+
+html[data-bs-theme="dark"] .list-group-item:hover {
+    background-color: #374151;
+}
+
+html[data-bs-theme="dark"] .text-primary {
+    color: #ffb3ba !important;
+}
+
+html[data-bs-theme="dark"] .invalid-feedback {
+    color: #ffb4b4;
+}
+
+html[data-bs-theme="dark"] .form-text {
+    color: #cbd5e1;
+}
+
+
+/* 6. ALTO CONTRASTE */
+
+html.alto-contraste {
+    --a11y-bg: #000000;
+    --a11y-surface: #000000;
+    --a11y-text: #ffffff;
+    --a11y-muted: #ffffff;
+    --a11y-border: #ffffff;
+    --a11y-link: #ffff00;
+    --a11y-focus: #ffff00;
+}
+
+html.alto-contraste body,
+html.alto-contraste main,
+html.alto-contraste section,
+html.alto-contraste .navbar,
+html.alto-contraste footer,
+html.alto-contraste .card,
+html.alto-contraste .card > div,
+html.alto-contraste .modal-content,
+html.alto-contraste .modal-header,
+html.alto-contraste .accordion-item,
+html.alto-contraste .accordion-button,
+html.alto-contraste .list-group-item,
+html.alto-contraste .bg-light,
+html.alto-contraste #recursos,
+html.alto-contraste #carouselPrincipal .carousel-item > div {
+    background: #000000 !important;
+    color: #ffffff !important;
+}
+
+html.alto-contraste h1,
+html.alto-contraste h2,
+html.alto-contraste h3,
+html.alto-contraste h4,
+html.alto-contraste h5,
+html.alto-contraste h6,
+html.alto-contraste p,
+html.alto-contraste small,
+html.alto-contraste label,
+html.alto-contraste .text-secondary,
+html.alto-contraste .text-muted,
+html.alto-contraste .form-text {
+    color: #ffffff !important;
+}
+
+html.alto-contraste a:not(.btn) {
+    color: #ffff00 !important;
+    text-decoration: underline !important;
+}
+
+html.alto-contraste .btn,
+html.alto-contraste .badge {
+    background: #ffff00 !important;
+    color: #000000 !important;
+    border: 2px solid #ffff00 !important;
+}
+
+html.alto-contraste .form-control,
+html.alto-contraste .form-select {
+    background: #000000;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
+
+html.alto-contraste .form-control::placeholder {
+    color: #ffffff;
+    opacity: 1;
+}
+
+html.alto-contraste .card,
+html.alto-contraste .accordion-item,
+html.alto-contraste .list-group-item {
+    border: 1px solid #ffffff !important;
+}
+
+html.alto-contraste .alert {
+    background: #000000;
+    color: #ffffff;
+    border: 2px solid #ffff00;
+}
+
+html.alto-contraste .invalid-feedback {
+    color: #ffff00 !important;
+    font-weight: 700;
+}
+
+html.alto-contraste i {
+    color: inherit !important;
+}
+
+html.alto-contraste .btn-close {
+    filter: invert(1);
+}
+
+
+/* 7. RESALTADO DE ENLACES */
+
+html.resaltar-enlaces a {
+    text-decoration: underline !important;
+    text-decoration-thickness: 2px !important;
+    text-underline-offset: 4px;
+}
+
+html.resaltar-enlaces a:not(.btn):hover {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+
+/* 8. MOVIMIENTO REDUCIDO */
+
+html.reducir-movimiento {
+    scroll-behavior: auto !important;
+}
+
+html.reducir-movimiento *,
+html.reducir-movimiento *::before,
+html.reducir-movimiento *::after {
+    animation: none !important;
+    transition: none !important;
+}
+
+html.reducir-movimiento .btn:hover,
+html.reducir-movimiento .card:hover {
+    transform: none !important;
+}
+
+
+/* 9. BOTÓN DE ACCESIBILIDAD */
+
+#accesibilidadBoton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1030;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 12px 18px;
+    border: 2px solid #ffffff;
+    border-radius: 30px;
+
+    background: #96333d;
+    color: #ffffff;
+    font-weight: 700;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,.25);
+}
+
+#accesibilidadBoton i {
+    font-size: 1.4rem;
+}
+
+/* Evitar que el botón flotante tape controles */
+
+body {
+    padding-bottom: 90px;
+}
+
+html.texto-ampliado #accesibilidadBoton {
+    position: static;
+    margin: 15px auto;
+}
+
+
+/* 10. PANEL DE ACCESIBILIDAD */
+
+#panelAccesibilidad {
+    --bs-offcanvas-width: min(400px, 100vw);
+
+    background: var(--a11y-bg);
+    color: var(--a11y-text);
+}
+
+#panelAccesibilidad .offcanvas-header {
+    background: #141827;
+    color: #ffffff;
+    padding: 20px;
+}
+
+#panelAccesibilidad .offcanvas-body {
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.a11y-option {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--a11y-border);
+}
+
+.a11y-option .form-check-label {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.a11y-option .form-check-input {
+    width: 2.5em;
+    height: 1.4em;
+    cursor: pointer;
+}
+
+.a11y-description {
+    color: var(--a11y-muted);
+    font-size: .85rem;
+    margin-top: 6px;
+}
+
+.a11y-font-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+#valorTexto {
+    font-weight: 700;
+}
+
+
+/* 11. TEXTO AMPLIADO */
+
+html.texto-ampliado .navbar .container {
+    flex-wrap: wrap;
+}
+
+html.texto-ampliado .navbar-brand {
+    white-space: normal;
+    max-width: 75%;
+}
+
+html.texto-ampliado .row > * {
+    min-width: 0;
+}
+
+html.texto-ampliado #carouselPrincipal h1,
+html.texto-ampliado #carouselPrincipal h2 {
+    font-size: 1.5rem;
+    overflow-wrap: anywhere;
+}
+
+html.texto-ampliado #carouselPrincipal .carousel-item > div {
+    height: auto;
+    min-height: 0;
+}
+
+html.texto-ampliado #carouselPrincipal .container {
+    padding-top: 2rem !important;
+    padding-bottom: 3rem !important;
+}
+
+html.texto-ampliado #recursos .flex-grow-1 {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* 12. ADAPTACIÓN A DISPOSITIVOS MÓVILES */
+
+@media (max-width: 575.98px) {
+
+    #accesibilidadBoton {
+        bottom: 12px;
+        right: 12px;
+        font-size: .85rem;
+    }
+
+    #panelAccesibilidad .offcanvas-body {
+        padding: 16px;
+    }
+
+    .a11y-font-controls {
+        gap: 8px;
+    }
+}
+
+
+/* 13. MEJORAS DETECTADAS DURANTE LAS PRUEBAS */
+
+#carouselPrincipal .carousel-indicators button {
+    position: relative;
+    min-height: 44px;
+    height: 44px !important;
+    width: 44px;
+    margin: 0 3px;
+    border: 0;
+    padding: 0;
+    background: transparent !important;
+    opacity: 1;
+}
+
+#carouselPrincipal .carousel-indicators button::after {
+    content: "";
+    position: absolute;
+    left: 6px;
+    right: 6px;
+    top: 19px;
+    height: 6px;
+    border: 1px solid #ffffff;
+    border-radius: 6px;
+    background: transparent;
+}
+
+#carouselPrincipal .carousel-indicators button.active::after {
+    background: #ffffff;
+}
+
+#carouselPrincipal .carousel-control-prev-icon,
+#carouselPrincipal .carousel-control-next-icon {
+    filter: none !important;
+}
+
+#carouselPrincipal .carousel-control-prev,
+#carouselPrincipal .carousel-control-next {
+    opacity: 1;
+    min-width: 44px;
+}
+
+html.alto-contraste #carouselPrincipal
+.carousel-indicators button::after {
+    border-color: #ffff00;
+}
+
+html.alto-contraste #carouselPrincipal
+.carousel-indicators button.active::after {
+    background: #ffff00;
+}
+
+html.alto-contraste #accesibilidadBoton {
+    background: #ffff00;
+    color: #000000;
+    border-color: #ffffff;
+}
+
+html.alto-contraste
+#panelAccesibilidad .offcanvas-header {
+    background: #000000;
+    border-bottom: 2px solid #ffffff;
+}
+
+#panelAccesibilidad .offcanvas-title {
+    overflow-wrap: anywhere;
+}
+
+#panelAccesibilidad .offcanvas-header .btn-close {
+    flex-shrink: 0;
+    min-width: 44px;
+}
+
+#panelAccesibilidad .form-check-input {
+    border-color: var(--a11y-border);
+}
+
+/* Evitar que el botón de accesibilidad
+   oculte otros controles al navegar */
+
+html {
+    scroll-padding-bottom: 100px;
+}
+
+@media (max-width: 767.98px) {
+
+    #accesibilidadBoton {
+        position: static;
+        margin: 15px auto;
+        max-width: calc(100% - 24px);
+    }
+
+    body {
+        padding-bottom: 0;
+    }
+}

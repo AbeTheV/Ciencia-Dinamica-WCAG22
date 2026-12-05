@@ -1,0 +1,1571 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Ciencia Dinámica: educación, ciencia, tecnología e innovación.">
+
+    <title>Inicio | Ciencia Dinámica 2.0</title>
+
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Estilos de la plataforma educativa -->
+<link rel="stylesheet" href="css/plataforma.css">
+
+<!-- Sistema global de accesibilidad -->
+<link rel="stylesheet" href="css/accesibilidad.css">
+</head>
+
+<body>
+
+    
+<!-- BARRA DE NAVEGACIÓN GLOBAL -->
+<header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark"
+         aria-label="Navegación principal">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+
+                <i class="bi bi-mortarboard-fill me-2"
+                   aria-hidden="true"></i>
+
+                Ciencia Dinámica 2.0
+
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Abrir o cerrar menú principal">
+
+                <span class="navbar-toggler-icon"
+                      aria-hidden="true"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse"
+                 id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                           href="index.html"
+                           aria-current="page">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="cursos.html">
+                            Cursos
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="index.html#recursos">
+                            Recursos
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="index.html#contacto">
+                            Contacto
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="dashboard.html">
+                            Mi aprendizaje
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+
+                        <a class="btn btn-primary"
+                           href="login.html">
+
+                            <i class="bi bi-person-circle me-2"
+                               aria-hidden="true"></i>
+
+                            Iniciar sesión
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        
+<!-- SECCIÓN DE BIENVENIDA - CARRUSEL -->
+<section id="inicio">
+
+    <div id="carouselPrincipal"
+     class="carousel slide"
+     data-bs-ride="false"
+     data-bs-interval="6000"
+     data-bs-pause="false">
+
+        <!-- INDICADORES -->
+        <div class="carousel-indicators">
+
+            <button type="button"
+                data-bs-target="#carouselPrincipal"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Diapositiva 1">
+            </button>
+
+            <button type="button"
+                data-bs-target="#carouselPrincipal"
+                data-bs-slide-to="1"
+                aria-label="Diapositiva 2">
+            </button>
+
+            <button type="button"
+                data-bs-target="#carouselPrincipal"
+                data-bs-slide-to="2"
+                aria-label="Diapositiva 3">
+            </button>
+
+        </div>
+
+        <div class="carousel-inner">
+
+            <!-- DIAPOSITIVA 1 -->
+            <div class="carousel-item active">
+
+                <div class="bg-primary text-white text-center py-5">
+
+                    <div class="container py-5">
+
+                        <i class="bi bi-mortarboard-fill display-1"></i>
+
+                        <h1 class="display-4 fw-bold mt-3">
+                            Bienvenidos a Ciencia Dinámica
+                        </h1>
+
+                        <p class="lead">
+                            Educación, ciencia, tecnología e innovación
+                            para transformar el aprendizaje.
+                        </p>
+
+                        <a href="#cursos"
+                            class="btn btn-light btn-lg mt-3">
+
+                            <i class="bi bi-book me-2"></i>
+                            Explorar cursos
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- DIAPOSITIVA 2 -->
+            <div class="carousel-item">
+
+                <div class="bg-dark text-white text-center py-5">
+
+                    <div class="container py-5">
+
+                        <i class="bi bi-robot display-1"></i>
+
+                        <h2 class="display-4 fw-bold mt-3">
+                            Inteligencia artificial en la educación
+                        </h2>
+
+                        <p class="lead">
+                            Descubre nuevas herramientas para innovar
+                            en los procesos de enseñanza y aprendizaje.
+                        </p>
+
+                        <a href="#cursos"
+                            class="btn btn-outline-light btn-lg mt-3">
+
+                            Conocer más
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- DIAPOSITIVA 3 -->
+            <div class="carousel-item">
+
+                <div class="bg-success text-white text-center py-5">
+
+                    <div class="container py-5">
+
+                        <i class="bi bi-lightbulb-fill display-1"></i>
+
+                        <h2 class="display-4 fw-bold mt-3">
+                            Innovación y competencias digitales
+                        </h2>
+
+                        <p class="lead">
+                            Desarrolla habilidades para afrontar
+                            los desafíos de la transformación digital.
+                        </p>
+
+                        <a href="#recursos"
+                            class="btn btn-light btn-lg mt-3">
+
+                            Explorar recursos
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CONTROL ANTERIOR -->
+        
+<!-- CONTROL ANTERIOR -->
+<button class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselPrincipal"
+        data-bs-slide="prev"
+        aria-label="Diapositiva anterior">
+
+    <span class="carousel-control-prev-icon"
+          aria-hidden="true"></span>
+
+</button>
+
+
+        
+<!-- CONTROL SIGUIENTE -->
+<button class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselPrincipal"
+        data-bs-slide="next"
+        aria-label="Diapositiva siguiente">
+
+    <span class="carousel-control-next-icon"
+          aria-hidden="true"></span>
+
+</button>
+
+
+    </div>
+
+    <div class="text-center py-2 bg-light">
+        <button id="controlCarrusel"
+        type="button"
+        class="btn btn-outline-dark btn-sm"
+        aria-controls="carouselPrincipal">
+
+    Reanudar carrusel
+
+</button>
+    </div>
+
+</section>
+
+
+       
+<!-- SECCIÓN NOSOTROS -->
+<section id="nosotros"
+         class="container py-5"
+         aria-labelledby="tituloNosotros">
+
+    <h2 id="tituloNosotros" class="text-center fw-bold">
+        Aprende sin barreras
+    </h2>
+
+    <p class="text-center text-secondary mb-5">
+
+        Ciencia Dinámica 2.0 es una plataforma educativa
+        que promueve el aprendizaje inclusivo, la innovación
+        y el desarrollo de competencias digitales.
+
+        Nuestra propuesta incorpora principios de accesibilidad
+        web WCAG 2.2 para facilitar la participación de
+        personas con diferentes necesidades.
+
+    </p>
+
+    <div class="row g-4">
+
+        <div class="col-12 col-md-6 col-lg-3">
+
+            <article class="card feature-card h-100">
+
+                <div class="card-body text-center">
+
+                    <i class="bi bi-universal-access feature-icon"
+                       aria-hidden="true"></i>
+
+                    <h3 class="h5 fw-bold mt-3">
+                        Accesibilidad
+                    </h3>
+
+                    <p>
+                        Personaliza el contraste, el tamaño
+                        del texto y la apariencia.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+
+            <article class="card feature-card h-100">
+
+                <div class="card-body text-center">
+
+                    <i class="bi bi-mortarboard feature-icon"
+                       aria-hidden="true"></i>
+
+                    <h3 class="h5 fw-bold mt-3">
+                        Formación
+                    </h3>
+
+                    <p>
+                        Explora contenidos y desarrolla
+                        nuevas competencias profesionales.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+
+            <article class="card feature-card h-100">
+
+                <div class="card-body text-center">
+
+                    <i class="bi bi-phone feature-icon"
+                       aria-hidden="true"></i>
+
+                    <h3 class="h5 fw-bold mt-3">
+                        Diseño adaptable
+                    </h3>
+
+                    <p>
+                        Accede desde computadoras,
+                        tabletas y teléfonos móviles.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+
+            <article class="card feature-card h-100">
+
+                <div class="card-body text-center">
+
+                    <i class="bi bi-graph-up-arrow feature-icon"
+                       aria-hidden="true"></i>
+
+                    <h3 class="h5 fw-bold mt-3">
+                        Tu progreso
+                    </h3>
+
+                    <p>
+                        Consulta tus actividades y registra
+                        tus avances de aprendizaje.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+    <div class="text-center mt-5">
+
+        <a href="cursos.html"
+           class="btn btn-primary btn-lg">
+
+            <i class="bi bi-book me-2"
+               aria-hidden="true"></i>
+
+            Explorar catálogo de cursos
+
+        </a>
+
+    </div>
+
+</section>
+
+
+        
+<!-- SECCIÓN CURSOS -->
+<section id="cursos" class="container py-5">
+
+    <h2 class="text-center fw-bold">
+        Nuestros cursos
+    </h2>
+
+    <p class="text-center text-secondary mb-5">
+        Formación para el desarrollo de competencias profesionales.
+    </p>
+
+    <div class="row g-4">
+
+        <!-- CURSO 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card h-100 shadow-sm">
+
+                <div class="bg-primary text-white text-center py-4">
+                    <i class="bi bi-laptop display-3"
+                        aria-hidden="true"></i>
+                </div>
+
+                <div class="card-body d-flex flex-column">
+
+                    <span class="badge bg-primary align-self-start mb-3">
+                        Educación digital
+                    </span>
+
+                    <h3 class="card-title h5 fw-bold">
+                        Competencia Digital Docente
+                    </h3>
+
+                    <p class="card-text">
+                        Desarrolla habilidades digitales para integrar
+                        tecnologías en los procesos educativos.
+                    </p>
+
+                    <p class="text-secondary">
+                        <i class="bi bi-bar-chart me-2"></i>
+                        Niveles A1 - C2
+                    </p>
+
+                    <button type="button"
+                        class="btn btn-primary mt-auto"
+                        data-bs-toggle="modal"
+                        data-bs-target="#modalCurso1">
+                        Ver información
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CURSO 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card h-100 shadow-sm">
+
+                <div class="bg-dark text-white text-center py-4">
+                    <i class="bi bi-robot display-3"
+                        aria-hidden="true"></i>
+                </div>
+
+                <div class="card-body d-flex flex-column">
+
+                    <span class="badge bg-dark align-self-start mb-3">
+                        Inteligencia artificial
+                    </span>
+
+                    <h3 class="card-title h5 fw-bold">
+                        Tutoría Académica con IA
+                    </h3>
+
+                    <p class="card-text">
+                        Aprende a utilizar herramientas de inteligencia
+                        artificial para fortalecer la tutoría académica.
+                    </p>
+
+                    <p class="text-secondary">
+                        <i class="bi bi-journal-bookmark me-2"></i>
+                        5 módulos de aprendizaje
+                    </p>
+
+                    <button type="button"
+                        class="btn btn-primary mt-auto"
+                        data-bs-toggle="modal"
+                        data-bs-target="#modalCurso2">
+                        Ver información
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CURSO 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card h-100 shadow-sm">
+
+                <div class="bg-success text-white text-center py-4">
+                    <i class="bi bi-controller display-3"
+                        aria-hidden="true"></i>
+                </div>
+
+                <div class="card-body d-flex flex-column">
+
+                    <span class="badge bg-success align-self-start mb-3">
+                        Innovación educativa
+                    </span>
+
+                    <h3 class="card-title h5 fw-bold">
+                        Gamificación Educativa
+                    </h3>
+
+                    <p class="card-text">
+                        Diseña experiencias educativas motivadoras
+                        mediante dinámicas y mecánicas de juego.
+                    </p>
+
+                    <p class="text-secondary">
+                        <i class="bi bi-puzzle me-2"></i>
+                        Aprendizaje práctico
+                    </p>
+
+                    <button type="button"
+                        class="btn btn-primary mt-auto"
+                        data-bs-toggle="modal"
+                        data-bs-target="#modalCurso3">
+                        Ver información
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+       
+<!-- SECCIÓN RECURSOS EDUCATIVOS -->
+<section id="recursos" class="bg-light py-5">
+
+    <div class="container">
+
+        <h2 class="text-center fw-bold">
+            Recursos educativos
+        </h2>
+
+        <p class="text-center text-secondary mb-5">
+            Herramientas y materiales para fortalecer
+            el aprendizaje y la innovación educativa.
+        </p>
+
+        <div class="row g-4">
+
+            <!-- RECURSOS DIGITALES -->
+            <div class="col-12 col-lg-6">
+
+                <h3 class="h4 fw-bold mb-4">
+                    <i class="bi bi-folder2-open text-primary me-2"></i>
+                    Recursos digitales
+                </h3>
+
+                <div class="list-group shadow-sm">
+
+                    <!-- RECURSO 1 -->
+                    <a href="https://getbootstrap.com/docs/5.3/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="list-group-item list-group-item-action p-3">
+
+                        <div class="d-flex align-items-center">
+
+                            <i class="bi bi-code-square fs-2 text-primary me-3"
+                                aria-hidden="true"></i>
+
+                            <div class="flex-grow-1">
+
+                                <h4 class="h6 fw-bold mb-1">
+                                    Documentación de Bootstrap
+                                </h4>
+
+                                <small class="text-secondary">
+                                    Componentes y diseño de interfaces web.
+                                </small>
+
+                            </div>
+
+                            <span class="badge bg-primary rounded-pill ms-2">
+                                Web
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                    <!-- RECURSO 2 -->
+                    <a href="https://developer.mozilla.org/es/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="list-group-item list-group-item-action p-3">
+
+                        <div class="d-flex align-items-center">
+
+                            <i class="bi bi-journal-code fs-2 text-success me-3"
+                                aria-hidden="true"></i>
+
+                            <div class="flex-grow-1">
+
+                                <h4 class="h6 fw-bold mb-1">
+                                    MDN Web Docs
+                                </h4>
+
+                                <small class="text-secondary">
+                                    Recursos sobre HTML, CSS y JavaScript.
+                                </small>
+
+                            </div>
+
+                            <span class="badge bg-success rounded-pill ms-2">
+                                Guía
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                    <!-- RECURSO 3 -->
+                    <a href="https://www.w3.org/WAI/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="list-group-item list-group-item-action p-3">
+
+                        <div class="d-flex align-items-center">
+
+                            <i class="bi bi-universal-access fs-2 text-danger me-3"
+                                aria-hidden="true"></i>
+
+                            <div class="flex-grow-1">
+
+                                <h4 class="h6 fw-bold mb-1">
+                                    Accesibilidad web
+                                </h4>
+
+                                <small class="text-secondary">
+                                    Orientaciones y estándares de la W3C.
+                                </small>
+
+                            </div>
+
+                            <span class="badge bg-danger rounded-pill ms-2">
+                                W3C
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                    <!-- RECURSO 4 -->
+                    <a href="https://moodle.org/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="list-group-item list-group-item-action p-3">
+
+                        <div class="d-flex align-items-center">
+
+                            <i class="bi bi-mortarboard fs-2 text-warning me-3"
+                                aria-hidden="true"></i>
+
+                            <div class="flex-grow-1">
+
+                                <h4 class="h6 fw-bold mb-1">
+                                    Moodle
+                                </h4>
+
+                                <small class="text-secondary">
+                                    Plataforma de aprendizaje virtual.
+                                </small>
+
+                            </div>
+
+                            <span class="badge text-bg-warning rounded-pill ms-2">
+                                LMS
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                    <!-- RECURSO 5 -->
+                    <a href="https://www.canva.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="list-group-item list-group-item-action p-3">
+
+                        <div class="d-flex align-items-center">
+
+                            <i class="bi bi-palette fs-2 text-info me-3"
+                                aria-hidden="true"></i>
+
+                            <div class="flex-grow-1">
+
+                                <h4 class="h6 fw-bold mb-1">
+                                    Canva
+                                </h4>
+
+                                <small class="text-secondary">
+                                    Diseño de materiales educativos digitales.
+                                </small>
+
+                            </div>
+
+                            <span class="badge text-bg-info rounded-pill ms-2">
+                                Diseño
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- PREGUNTAS FRECUENTES -->
+            <div class="col-12 col-lg-6">
+
+                <h3 class="h4 fw-bold mb-4">
+                    <i class="bi bi-question-circle text-primary me-2"></i>
+                    Preguntas frecuentes
+                </h3>
+
+                <div class="accordion shadow-sm" id="acordeonFAQ">
+
+                    <!-- PREGUNTA 1 -->
+                    <div class="accordion-item">
+
+                        <h4 class="accordion-header" id="pregunta1">
+
+                            <button class="accordion-button"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#respuesta1"
+                                aria-expanded="true"
+                                aria-controls="respuesta1">
+
+                                ¿Qué es Ciencia Dinámica?
+
+                            </button>
+
+                        </h4>
+
+                        <div id="respuesta1"
+                            class="accordion-collapse collapse show"
+                            aria-labelledby="pregunta1"
+                            data-bs-parent="#acordeonFAQ">
+
+                            <div class="accordion-body">
+
+                                Es una iniciativa orientada a promover
+                                la educación, la ciencia, la tecnología
+                                y la innovación mediante recursos
+                                y experiencias de aprendizaje.
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- PREGUNTA 2 -->
+                    <div class="accordion-item">
+
+                        <h4 class="accordion-header" id="pregunta2">
+
+                            <button class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#respuesta2"
+                                aria-expanded="false"
+                                aria-controls="respuesta2">
+
+                                ¿A quiénes están dirigidos los cursos?
+
+                            </button>
+
+                        </h4>
+
+                        <div id="respuesta2"
+                            class="accordion-collapse collapse"
+                            aria-labelledby="pregunta2"
+                            data-bs-parent="#acordeonFAQ">
+
+                            <div class="accordion-body">
+
+                                Los programas están orientados a docentes,
+                                estudiantes, profesionales y personas
+                                interesadas en desarrollar competencias
+                                digitales y educativas.
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- PREGUNTA 3 -->
+                    <div class="accordion-item">
+
+                        <h4 class="accordion-header" id="pregunta3">
+
+                            <button class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#respuesta3"
+                                aria-expanded="false"
+                                aria-controls="respuesta3">
+
+                                ¿Cómo puedo inscribirme?
+
+                            </button>
+
+                        </h4>
+
+                        <div id="respuesta3"
+                            class="accordion-collapse collapse"
+                            aria-labelledby="pregunta3"
+                            data-bs-parent="#acordeonFAQ">
+
+                            <div class="accordion-body">
+
+                                Puedes consultar la información de cada
+                                curso y utilizar la sección de contacto
+                                para conocer las condiciones de inscripción.
+
+                                <div class="mt-3">
+
+                                    <a href="#contacto"
+                                        class="btn btn-outline-primary btn-sm">
+
+                                        Solicitar información
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- PREGUNTA 4 -->
+                    <div class="accordion-item">
+
+                        <h4 class="accordion-header" id="pregunta4">
+
+                            <button class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#respuesta4"
+                                aria-expanded="false"
+                                aria-controls="respuesta4">
+
+                                ¿Los cursos ofrecen certificados?
+
+                            </button>
+
+                        </h4>
+
+                        <div id="respuesta4"
+                            class="accordion-collapse collapse"
+                            aria-labelledby="pregunta4"
+                            data-bs-parent="#acordeonFAQ">
+
+                            <div class="accordion-body">
+
+                                Las condiciones de certificación dependerán
+                                de las características y requisitos de
+                                cada programa de formación.
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- PREGUNTA 5 -->
+                    <div class="accordion-item">
+
+                        <h4 class="accordion-header" id="pregunta5">
+
+                            <button class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#respuesta5"
+                                aria-expanded="false"
+                                aria-controls="respuesta5">
+
+                                ¿Puedo acceder desde mi teléfono móvil?
+
+                            </button>
+
+                        </h4>
+
+                        <div id="respuesta5"
+                            class="accordion-collapse collapse"
+                            aria-labelledby="pregunta5"
+                            data-bs-parent="#acordeonFAQ">
+
+                            <div class="accordion-body">
+
+                                El portal utiliza el diseño responsivo
+                                de Bootstrap para facilitar su visualización
+                                desde computadoras, tabletas y teléfonos
+                                móviles.
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+       
+<!-- SECCIÓN CONTACTO -->
+<section id="contacto" class="container py-5">
+
+    <h2 class="text-center fw-bold">
+        Contáctanos
+    </h2>
+
+    <p class="text-center text-secondary mb-5">
+        Estamos para ayudarte. Solicita información sobre
+        nuestros cursos y recursos educativos.
+    </p>
+
+    <div class="row g-4">
+
+        <!-- INFORMACIÓN DE CONTACTO -->
+        <div class="col-12 col-lg-4">
+
+            <div class="card h-100 border-0 bg-dark text-white shadow">
+
+                <div class="card-body p-4">
+
+                    <h3 class="h4 fw-bold mb-4">
+                        Información de contacto
+                    </h3>
+
+                    <div class="d-flex align-items-start mb-4">
+
+                        <i class="bi bi-geo-alt fs-3 me-3"
+                            aria-hidden="true"></i>
+
+                        <div>
+                            <h4 class="h6 fw-bold">Ubicación</h4>
+                            <p>Manta, Manabí, Ecuador.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="d-flex align-items-start mb-4">
+
+                        <i class="bi bi-globe fs-3 me-3"
+                            aria-hidden="true"></i>
+
+                        <div>
+                            <h4 class="h6 fw-bold">Modalidad</h4>
+                            <p>Formación y recursos en línea.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="d-flex align-items-start mb-4">
+
+                        <i class="bi bi-chat-dots fs-3 me-3"
+                            aria-hidden="true"></i>
+
+                        <div>
+                            <h4 class="h6 fw-bold">Consultas</h4>
+                            <p>
+                                Información académica, cursos
+                                y recursos educativos.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <hr>
+
+                    <p class="small mb-0">
+                        Ciencia Dinámica: educación, ciencia,
+                        tecnología e innovación.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- FORMULARIO -->
+        <div class="col-12 col-lg-8">
+
+            <div class="card border-0 shadow-sm">
+
+                <div class="card-body p-4">
+
+                    <h3 class="h4 fw-bold mb-4">
+                        Envíanos un mensaje
+                    </h3>
+
+                    <div id="alertaFormulario"
+                        class="alert alert-success d-none"
+                        role="status"
+                        aria-live="polite">
+                    </div>
+
+                    <form id="formContacto"
+                        class="needs-validation"
+                        novalidate>
+
+                        <div class="row g-3">
+
+                            <!-- NOMBRE -->
+                            <div class="col-12 col-md-6">
+
+                                <label for="nombre"
+                                    class="form-label fw-medium">
+                                    Nombres y apellidos *
+                                </label>
+
+                                <input type="text"
+                                    class="form-control"
+                                    id="nombre"
+                                    name="nombre"
+                                    placeholder="Ingrese su nombre"
+                                    minlength="3"
+                                    maxlength="100"
+                                    required
+                                    autocomplete="name"
+                                    aria-describedby="errorNombre">
+
+                                <div class="invalid-feedback"
+                                    id="errorNombre">
+                                    Ingrese un nombre válido.
+                                </div>
+
+                            </div>
+
+                            <!-- CORREO -->
+                            <div class="col-12 col-md-6">
+
+                                <label for="correo"
+                                    class="form-label fw-medium">
+                                    Correo electrónico *
+                                </label>
+
+                                <input type="email"
+                                    class="form-control"
+                                    id="correo"
+                                    name="correo"
+                                    placeholder="ejemplo@correo.com"
+                                    required
+                                    autocomplete="email"
+                                    aria-describedby="errorCorreo">
+
+                                <div class="invalid-feedback"
+                                    id="errorCorreo">
+                                    Ingrese un correo electrónico válido.
+                                </div>
+
+                            </div>
+
+                            <!-- TELÉFONO -->
+                            <div class="col-12 col-md-6">
+
+                                <label for="telefono"
+                                    class="form-label fw-medium">
+                                    Teléfono (opcional)
+                                </label>
+
+                                <input type="tel"
+                                    class="form-control"
+                                    id="telefono"
+                                    name="telefono"
+                                    autocomplete="tel"
+                                    placeholder="0999999999">
+
+                            </div>
+
+                            <!-- CURSO -->
+                            <div class="col-12 col-md-6">
+
+                                <label for="curso"
+                                    class="form-label fw-medium">
+                                    Curso de interés *
+                                </label>
+
+                                <select class="form-select"
+                                    id="curso"
+                                    name="curso"
+                                    required
+                                    aria-describedby="errorCurso">
+
+                                    <option value="">
+                                        Seleccione una opción
+                                    </option>
+
+                                    <option value="CDD">
+                                        Competencia Digital Docente
+                                    </option>
+
+                                    <option value="IA">
+                                        Tutoría Académica con IA
+                                    </option>
+
+                                    <option value="GAM">
+                                        Gamificación Educativa
+                                    </option>
+
+                                    <option value="OTRO">
+                                        Información general
+                                    </option>
+
+                                </select>
+
+                                <div class="invalid-feedback"
+                                    id="errorCurso">
+                                    Seleccione una opción.
+                                </div>
+
+                            </div>
+
+                            <!-- MENSAJE -->
+                            <div class="col-12">
+
+                                <label for="mensaje"
+                                    class="form-label fw-medium">
+                                    Mensaje *
+                                </label>
+
+                                <textarea class="form-control"
+                                    id="mensaje"
+                                    name="mensaje"
+                                    rows="5"
+                                    minlength="10"
+                                    maxlength="500"
+                                    placeholder="Escriba su consulta..."
+                                    required
+                                    aria-describedby="contadorCaracteres errorMensaje"></textarea>
+
+                                <div class="invalid-feedback"
+                                    id="errorMensaje">
+                                    Escriba un mensaje de al menos
+                                    10 caracteres.
+                                </div>
+
+                                <div class="form-text text-end"
+                                    id="contadorCaracteres">
+                                    0 / 500 caracteres
+                                </div>
+
+                            </div>
+
+                            <!-- CONSENTIMIENTO -->
+                            <div class="col-12">
+
+                                <div class="form-check">
+
+                                    <input class="form-check-input"
+                                        type="checkbox"
+                                        id="consentimiento"
+                                        required
+                                        aria-describedby="errorConsentimiento">
+
+                                    <label class="form-check-label"
+                                        for="consentimiento">
+
+                                        Acepto utilizar mis datos
+                                        para esta demostración académica.
+
+                                    </label>
+
+                                    <div class="invalid-feedback"
+                                        id="errorConsentimiento">
+                                        Debe aceptar para continuar.
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- AVISO -->
+                            <div class="col-12">
+
+                                <div class="alert alert-info mb-0">
+
+                                    <i class="bi bi-info-circle me-2"
+                                        aria-hidden="true"></i>
+
+                                    Este formulario es una demostración
+                                    académica. Los datos no se envían
+                                    a ningún servidor.
+
+                                </div>
+
+                            </div>
+
+                            <!-- BOTONES -->
+                            <div class="col-12">
+
+                                <div class="d-grid gap-2 d-md-flex">
+
+                                    <button type="submit"
+                                        class="btn btn-primary">
+
+                                        <i class="bi bi-send me-2"
+                                            aria-hidden="true"></i>
+
+                                        Enviar mensaje
+
+                                    </button>
+
+                                    <button type="reset"
+                                        class="btn btn-outline-secondary">
+
+                                        <i class="bi bi-arrow-counterclockwise me-2"
+                                            aria-hidden="true"></i>
+
+                                        Limpiar formulario
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    </main>
+
+
+<!-- VENTANA MODAL CURSO 1 -->
+<div class="modal fade" id="modalCurso1"
+    tabindex="-1"
+    aria-labelledby="tituloCurso1"
+    aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header bg-primary text-white">
+
+                <h2 class="modal-title fs-5" id="tituloCurso1">
+                    Competencia Digital Docente
+                </h2>
+
+                <button type="button"
+                    class="btn-close btn-close-white"
+                    data-bs-dismiss="modal"
+                    aria-label="Cerrar">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <p>
+                    Programa de formación orientado al desarrollo
+                    de las competencias digitales del profesorado.
+                </p>
+
+                <h3 class="h6 fw-bold">Contenidos principales:</h3>
+
+                <ul>
+                    <li>Compromiso profesional.</li>
+                    <li>Recursos educativos digitales.</li>
+                    <li>Enseñanza y aprendizaje.</li>
+                    <li>Evaluación digital.</li>
+                    <li>Empoderamiento del alumnado.</li>
+                    <li>Competencia digital del alumnado.</li>
+                </ul>
+
+                <div class="alert alert-info mb-0">
+                    Formación organizada en niveles A1 a C2.
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal">
+                    Cerrar
+                </button>
+
+                <a href="#contacto"
+                    class="btn btn-primary"
+                    onclick="bootstrap.Modal.getInstance(
+                    document.getElementById('modalCurso1')).hide()">
+                    Solicitar información
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- VENTANA MODAL CURSO 2 -->
+<div class="modal fade" id="modalCurso2"
+    tabindex="-1"
+    aria-labelledby="tituloCurso2"
+    aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header bg-dark text-white">
+
+                <h2 class="modal-title fs-5" id="tituloCurso2">
+                    Tutoría Académica con IA
+                </h2>
+
+                <button type="button"
+                    class="btn-close btn-close-white"
+                    data-bs-dismiss="modal"
+                    aria-label="Cerrar">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <p>
+                    Formación orientada a la integración responsable
+                    de la inteligencia artificial en la tutoría académica.
+                </p>
+
+                <h3 class="h6 fw-bold">Contenidos propuestos:</h3>
+
+                <ul>
+                    <li>Fundamentos de inteligencia artificial.</li>
+                    <li>Herramientas de IA generativa.</li>
+                    <li>Diseño de estrategias tutoriales.</li>
+                    <li>Personalización del aprendizaje.</li>
+                    <li>Ética y buenas prácticas.</li>
+                </ul>
+
+                <div class="alert alert-info mb-0">
+                    Programa estructurado en cinco módulos.
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal">
+                    Cerrar
+                </button>
+
+                <a href="#contacto"
+                    class="btn btn-primary"
+                    onclick="bootstrap.Modal.getInstance(
+                    document.getElementById('modalCurso2')).hide()">
+                    Solicitar información
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- VENTANA MODAL CURSO 3 -->
+<div class="modal fade" id="modalCurso3"
+    tabindex="-1"
+    aria-labelledby="tituloCurso3"
+    aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header bg-success text-white">
+
+                <h2 class="modal-title fs-5" id="tituloCurso3">
+                    Gamificación Educativa
+                </h2>
+
+                <button type="button"
+                    class="btn-close btn-close-white"
+                    data-bs-dismiss="modal"
+                    aria-label="Cerrar">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <p>
+                    Aprende a diseñar experiencias de aprendizaje
+                    basadas en elementos y dinámicas de juego.
+                </p>
+
+                <h3 class="h6 fw-bold">Contenidos propuestos:</h3>
+
+                <ul>
+                    <li>Fundamentos de gamificación.</li>
+                    <li>Mecánicas y dinámicas de juego.</li>
+                    <li>Narrativa educativa.</li>
+                    <li>Herramientas digitales interactivas.</li>
+                    <li>Diseño de experiencias gamificadas.</li>
+                </ul>
+
+                <div class="alert alert-success mb-0">
+                    Enfoque práctico y creativo.
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal">
+                    Cerrar
+                </button>
+
+                <a href="#contacto"
+                    class="btn btn-primary"
+                    onclick="bootstrap.Modal.getInstance(
+                    document.getElementById('modalCurso3')).hide()">
+                    Solicitar información
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="bg-dark text-white text-center py-4">
+
+        <div class="container">
+
+            <p class="h5 fw-bold">Ciencia Dinámica</p>
+
+            <p class="mb-1">
+                Educación, ciencia, tecnología e innovación.
+            </p>
+
+            <small>
+                &copy; 2026 Ciencia Dinámica.
+                Todos los derechos reservados.
+            </small>
+
+        </div>
+
+    </footer>
+
+    <!-- Bootstrap 5.3.3 JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- JavaScript personalizado -->
+    <script src="js/script.js"></script>
+    <!-- Funcionalidades de la plataforma -->
+<script src="js/plataforma.js"></script>
+
+<!-- Sistema global de accesibilidad -->
+<script src="js/accesibilidad.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,646 @@
+
+/* ==================================================
+   CIENCIA DINÁMICA
+   Estilos personalizados sobre Bootstrap 5.3.3
+   Actividad 6 - Interacción Humano Computador
+   Autor: Abrahan Isaac Velásquez Ferrín
+   ================================================== */
+
+
+/* 1. VARIABLES DE IDENTIDAD VISUAL */
+
+:root {
+    --cd-primary: #b74650;
+    --cd-primary-dark: #96333d;
+    --cd-dark: #141827;
+    --cd-blue: #263550;
+    --cd-light: #f8f9fc;
+    --cd-white: #ffffff;
+    --cd-text: #283142;
+    --cd-muted: #64748b;
+    --cd-border: #e2e8f0;
+    --cd-shadow: 0 8px 28px rgba(20, 24, 39, 0.09);
+
+    --bs-primary: #b74650;
+    --bs-primary-rgb: 183, 70, 80;
+    --bs-body-color: #283142;
+    --bs-body-bg: #ffffff;
+}
+
+
+/* 2. ESTILOS GENERALES */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: system-ui, -apple-system,
+        BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+    color: var(--cd-text);
+    background-color: var(--cd-white);
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    letter-spacing: -0.025em;
+}
+
+main section:not(#inicio) {
+    padding-top: 70px !important;
+    padding-bottom: 70px !important;
+}
+
+main section > h2,
+main section > .container > h2 {
+    position: relative;
+    margin-bottom: 24px;
+    font-weight: 800 !important;
+    color: var(--cd-dark);
+}
+
+main section > h2::after,
+main section > .container > h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    margin: 16px auto 0;
+    border-radius: 10px;
+    background: var(--cd-primary);
+}
+
+.text-secondary {
+    color: var(--cd-muted) !important;
+}
+
+
+/* 3. BARRA DE NAVEGACIÓN */
+
+.navbar {
+    background: var(--cd-dark) !important;
+    padding: 14px 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+    font-size: 1.35rem;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px;
+}
+
+.navbar-brand i {
+    color: #e9959c;
+}
+
+.navbar .nav-link {
+    color: rgba(255, 255, 255, 0.82);
+    font-weight: 500;
+    margin: 0 4px;
+    padding: 8px 14px !important;
+    border-radius: 8px;
+    transition: background-color 0.25s ease,
+                color 0.25s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: white;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.35);
+}
+
+
+/* 4. CARRUSEL PRINCIPAL */
+
+#carouselPrincipal .carousel-item > div {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+}
+
+#carouselPrincipal .carousel-item:nth-child(1) > div {
+    background: linear-gradient(
+        135deg,
+        #141827 0%,
+        #263550 55%,
+        #96333d 100%
+    ) !important;
+}
+
+#carouselPrincipal .carousel-item:nth-child(2) > div {
+    background: linear-gradient(
+        135deg,
+        #141827 0%,
+        #374d70 100%
+    ) !important;
+}
+
+#carouselPrincipal .carousel-item:nth-child(3) > div {
+    background: linear-gradient(
+        135deg,
+        #96333d 0%,
+        #b74650 55%,
+        #632936 100%
+    ) !important;
+}
+
+#carouselPrincipal h1,
+#carouselPrincipal h2 {
+    font-weight: 800 !important;
+    text-shadow: 0 3px 15px rgba(0, 0, 0, 0.18);
+}
+
+#carouselPrincipal .lead {
+    max-width: 780px;
+    margin: 20px auto;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+#carouselPrincipal .display-1 {
+    color: rgba(255, 255, 255, 0.95);
+}
+
+#carouselPrincipal .container {
+    width: 82%;
+}
+
+.carousel-indicators button {
+    height: 5px !important;
+    border-radius: 10px;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 9%;
+}
+
+#controlCarrusel {
+    border-radius: 20px;
+    padding: 5px 20px;
+}
+
+
+/* 5. BOTONES PERSONALIZADOS */
+
+.btn {
+    border-radius: 9px;
+    font-weight: 600;
+    padding: 10px 20px;
+    transition: background-color 0.25s ease,
+                box-shadow 0.25s ease,
+                transform 0.25s ease;
+}
+
+.btn-primary {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: #b74650;
+    --bs-btn-border-color: #b74650;
+
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: #96333d;
+    --bs-btn-hover-border-color: #96333d;
+
+    --bs-btn-active-bg: #812b34;
+    --bs-btn-active-border-color: #812b34;
+    --bs-btn-focus-shadow-rgb: 183, 70, 80;
+    --bs-btn-disabled-bg: #b74650;
+    --bs-btn-disabled-border-color: #b74650;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #96333d;
+    --bs-btn-border-color: #b74650;
+
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: #b74650;
+    --bs-btn-hover-border-color: #b74650;
+
+    --bs-btn-active-bg: #96333d;
+    --bs-btn-active-border-color: #96333d;
+    --bs-btn-focus-shadow-rgb: 183, 70, 80;
+}
+
+.btn-sm {
+    padding: 6px 12px;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+
+/* 6. SECCIÓN NOSOTROS */
+
+#nosotros {
+    text-align: center;
+}
+
+#nosotros p {
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1.08rem;
+}
+
+
+/* 7. TARJETAS DE CURSOS */
+
+#cursos .card {
+    border: 1px solid var(--cd-border);
+    border-radius: 18px;
+    overflow: hidden;
+
+    box-shadow: var(--cd-shadow) !important;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+#cursos .card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 18px 35px rgba(20, 24, 39, 0.15) !important;
+}
+
+#cursos .card > div:first-child {
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#cursos .card > .bg-primary {
+    background: linear-gradient(
+        135deg, #b74650, #96333d
+    ) !important;
+}
+
+#cursos .card > .bg-dark {
+    background: linear-gradient(
+        135deg, #141827, #374d70
+    ) !important;
+}
+
+#cursos .card > .bg-success {
+    background: linear-gradient(
+        135deg, #146c63, #217d72
+    ) !important;
+}
+
+#cursos .card-body {
+    padding: 25px;
+}
+
+#cursos .card-title {
+    color: var(--cd-dark);
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+#cursos .card-text {
+    color: var(--cd-muted);
+}
+
+.badge {
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+
+/* 8. RECURSOS EDUCATIVOS */
+
+#recursos {
+    background: var(--cd-light) !important;
+}
+
+#recursos .list-group {
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--cd-shadow) !important;
+}
+
+#recursos .list-group-item {
+    border-color: var(--cd-border);
+
+    transition: background-color 0.25s ease;
+}
+
+#recursos .list-group-item:hover {
+    background-color: #fdf1f2;
+}
+
+
+/* 9. ACORDEÓN */
+
+.accordion {
+    --bs-accordion-border-color: #e2e8f0;
+    --bs-accordion-border-radius: 12px;
+    --bs-accordion-inner-border-radius: 11px;
+
+    --bs-accordion-active-bg: #f9e9eb;
+    --bs-accordion-active-color: #812b34;
+    --bs-accordion-btn-focus-box-shadow:
+        0 0 0 0.2rem rgba(183, 70, 80, 0.2);
+
+    border-radius: 14px;
+    box-shadow: var(--cd-shadow) !important;
+}
+
+.accordion-button {
+    font-weight: 600;
+    padding: 18px 22px;
+}
+
+.accordion-body {
+    padding: 22px;
+    color: var(--cd-text);
+}
+
+
+/* 10. VENTANAS MODALES */
+
+.modal-content {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.modal-header {
+    padding: 20px 24px;
+}
+
+.modal-body {
+    padding: 25px;
+}
+
+.modal-footer {
+    padding: 18px 24px;
+}
+
+.modal-header.bg-primary {
+    background: linear-gradient(
+        135deg, #b74650, #96333d
+    ) !important;
+}
+
+.modal-header.bg-dark {
+    background: var(--cd-dark) !important;
+}
+
+
+/* 11. FORMULARIO DE CONTACTO */
+
+#contacto .card {
+    border-radius: 18px;
+    box-shadow: var(--cd-shadow) !important;
+}
+
+#contacto .card.bg-dark {
+    background: linear-gradient(
+        145deg,
+        #141827,
+        #263550
+    ) !important;
+}
+
+#contacto .card.bg-dark i {
+    color: #e9959c;
+}
+
+#contacto .card-body {
+    padding: 30px !important;
+}
+
+.form-label {
+    font-weight: 600 !important;
+    color: var(--cd-dark);
+}
+
+.form-control,
+.form-select {
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    padding: 11px 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--cd-primary);
+
+    box-shadow:
+        0 0 0 0.2rem rgba(183, 70, 80, 0.15);
+}
+
+.form-check-input:checked {
+    background-color: var(--cd-primary);
+    border-color: var(--cd-primary);
+}
+
+textarea.form-control {
+    resize: vertical;
+}
+
+.alert {
+    border-radius: 10px;
+}
+
+
+/* 12. PIE DE PÁGINA */
+
+footer {
+    background: var(--cd-dark) !important;
+    border-top: 4px solid var(--cd-primary);
+    padding: 35px 0 !important;
+}
+
+footer h5 {
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+footer p,
+footer small {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+
+/* 13. ACCESIBILIDAD */
+
+:where(a, button, input, select, textarea):focus-visible {
+    outline: 3px solid #b74650;
+    outline-offset: 4px;
+}
+
+.navbar :where(a, button):focus-visible,
+#carouselPrincipal :where(a, button):focus-visible {
+    outline-color: #ffffff;
+}
+
+
+/* 14. DISEÑO RESPONSIVO */
+
+@media (max-width: 991.98px) {
+
+    .navbar .nav-link {
+        margin: 4px 0;
+    }
+
+    #carouselPrincipal .carousel-item > div {
+        min-height: 430px;
+    }
+
+    #carouselPrincipal h1,
+    #carouselPrincipal h2 {
+        font-size: 2.4rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+
+    main section:not(#inicio) {
+        padding-top: 45px !important;
+        padding-bottom: 45px !important;
+    }
+
+    #carouselPrincipal .carousel-item > div {
+        min-height: 420px;
+    }
+
+    #carouselPrincipal h1,
+    #carouselPrincipal h2 {
+        font-size: 1.9rem;
+    }
+
+    #carouselPrincipal .lead {
+        font-size: 1rem;
+    }
+
+    #carouselPrincipal .display-1 {
+        font-size: 3.5rem;
+    }
+
+    #carouselPrincipal .btn-lg {
+        font-size: 1rem;
+        padding: 10px 15px;
+    }
+
+    #contacto .card-body {
+        padding: 20px !important;
+    }
+
+    .navbar-brand {
+        font-size: 1.15rem;
+    }
+}
+
+
+/* 15. PREFERENCIAS DE MOVIMIENTO REDUCIDO */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .btn:hover,
+    #cursos .card:hover {
+        transform: none;
+    }
+}
+
+/* ==================================================
+   16. OPTIMIZACIÓN PARA PANTALLAS PEQUEÑAS
+   ================================================== */
+
+@media (max-width: 575.98px) {
+
+    #carouselPrincipal .carousel-item > div {
+        min-height: 380px;
+        padding-top: 30px !important;
+        padding-bottom: 45px !important;
+    }
+
+    #carouselPrincipal .container {
+        width: 85%;
+        padding-top: 20px !important;
+        padding-bottom: 20px !important;
+    }
+
+    #carouselPrincipal h1,
+    #carouselPrincipal h2 {
+        font-size: clamp(1.5rem, 6vw, 1.9rem);
+        line-height: 1.2;
+        overflow-wrap: break-word;
+    }
+
+    #carouselPrincipal .display-1 {
+        font-size: 2.8rem;
+    }
+
+    #carouselPrincipal .lead {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    #carouselPrincipal .btn-lg {
+        max-width: 100%;
+        white-space: normal;
+    }
+
+    .navbar-toggler {
+        padding: 5px 10px;
+    }
+
+    #recursos .list-group-item .flex-grow-1 {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    #contacto .card-body {
+        overflow-wrap: break-word;
+    }
+
+}
+
+
+/* 17. AJUSTES PARA PANTALLAS MUY PEQUEÑAS */
+
+@media (max-width: 359.98px) {
+
+    .navbar-brand {
+        font-size: 1rem;
+        margin-right: 6px;
+    }
+
+    #carouselPrincipal .display-1 {
+        font-size: 2.4rem;
+    }
+
+    #carouselPrincipal h1,
+    #carouselPrincipal h2 {
+        font-size: 1.5rem;
+    }
+
+    #recursos .list-group-item .badge {
+        display: none;
+    }
+
+}
