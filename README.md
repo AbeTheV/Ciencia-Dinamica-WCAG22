@@ -1,10 +1,10 @@
-
-# Ciencia Dinámica – Portal Web con Bootstrap
+# Ciencia Dinámica 2.0 — Aprende sin barreras
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap_5.3.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![WCAG](https://img.shields.io/badge/WCAG-2.2-286648?style=for-the-badge)
 
 ## 1. Información académica
 
@@ -13,457 +13,182 @@
 | Universidad | Universidad Técnica de Manabí |
 | Facultad | Ciencias Informáticas |
 | Carrera | Tecnologías de la Información en Línea |
-| Asignatura | Interacción Humano Computador |
-| Actividad | Actividad #6 – Frameworks para el diseño de interfaces gráficas |
-| Framework seleccionado | Bootstrap 5.3.3 |
+| Asignatura | Interacción Humano-Computador |
+| Actividad | 7. Construcción del front-end — Prototipo (Aplicación de tus sueños) acorde a principios WCAG 2.2 |
 | Autor | Abrahan Isaac Velásquez Ferrín |
 | Docente | Ing. Wilson Intriago |
 | Semestre | Quinto |
 | Año | 2026 |
 
-## 2. Descripción del proyecto
-
-Ciencia Dinámica es un prototipo de portal web educativo
-desarrollado como demostración práctica del framework
-Bootstrap, en el contexto de la asignatura Interacción
-Humano Computador.
-
-El proyecto presenta una interfaz web responsiva,
-personalizada e interactiva, orientada a la difusión
-de cursos, recursos educativos y servicios relacionados
-con la educación, la ciencia, la tecnología y la innovación.
-
-La aplicación integra componentes reutilizables de
-Bootstrap con HTML5, CSS3 y JavaScript, aplicando
-principios de usabilidad, accesibilidad, consistencia
-visual y diseño centrado en el usuario.
-
-## 3. Objetivos
-
-### 3.1. Objetivo general
-
-Desarrollar una interfaz gráfica web funcional y
-responsiva mediante Bootstrap 5.3.3, aplicando
-componentes reutilizables, estilos personalizados
-y principios de interacción humano-computador.
-
-### 3.2. Objetivos específicos
-
-- Integrar Bootstrap mediante una red de distribución
-  de contenidos (CDN).
-- Implementar componentes gráficos e interactivos.
-- Aplicar el sistema de cuadrícula responsivo.
-- Personalizar la interfaz mediante CSS.
-- Incorporar funcionalidades mediante JavaScript.
-- Implementar mecanismos de validación de formularios.
-- Evaluar la adaptación a distintos tamaños de pantalla.
-- Aplicar buenas prácticas de usabilidad y accesibilidad.
-
-## 4. Tecnologías utilizadas
-
-| Tecnología | Aplicación |
-|---|---|
-| HTML5 | Estructura semántica del portal |
-| CSS3 | Personalización de la interfaz |
-| JavaScript | Interactividad y validación |
-| Bootstrap 5.3.3 | Framework front-end |
-| Bootstrap Icons 1.11.3 | Iconografía |
-| Visual Studio Code | Editor de código |
-| Live Server | Servidor local de desarrollo |
-| Mozilla Firefox | Ejecución y pruebas responsivas |
-| Canva | Elaboración de la presentación académica |
-
-## 5. Estructura del proyecto
-
-    Ciencia-Dinamica-Bootstrap/
-    |
-    |-- index.html
-    |-- README.md
-    |
-    |-- css/
-    |   |-- styles.css
-    |
-    |-- js/
-    |   |-- script.js
-    |
-    |-- img/
-
-### Descripción de los archivos
-
-- index.html: estructura principal del portal y
-  componentes de Bootstrap.
-- css/styles.css: estilos personalizados, identidad
-  visual, media queries y mejoras de accesibilidad.
-- js/script.js: control del carrusel, validación
-  del formulario y navegación responsiva.
-- img/: carpeta reservada para recursos gráficos.
-- README.md: documentación técnica y académica.
-
-## 6. Componentes de Bootstrap implementados
-
-| Componente | Función |
-|---|---|
-| Navbar | Navegación principal responsiva |
-| Carousel | Presentación interactiva de contenidos |
-| Container | Organización del contenido |
-| Grid System | Distribución adaptable de elementos |
-| Cards | Presentación de cursos |
-| Modal | Información detallada de cursos |
-| Buttons | Ejecución de acciones |
-| Badges | Identificación de categorías |
-| Alerts | Retroalimentación al usuario |
-| Accordion | Preguntas frecuentes |
-| List Group | Recursos educativos |
-| Forms | Captura y validación de datos |
-| Collapse | Menú móvil y contenido desplegable |
-| Utilities | Espaciado, alineación y tipografía |
-
-## 7. Funcionalidades principales
-
-### 7.1. Navegación responsiva
-
-La barra de navegación permite acceder a las
-secciones Inicio, Nosotros, Cursos, Recursos
-y Contacto.
+## 2. Demostración pública
+
+- [Aplicación en GitHub Pages](https://abethev.github.io/Ciencia-Dinamica-WCAG22/)
+- [Repositorio del código fuente](https://github.com/AbeTheV/Ciencia-Dinamica-WCAG22)
+
+## 3. Descripción y objetivos
+
+Ciencia Dinámica 2.0 es un prototipo interactivo de plataforma educativa inclusiva que evoluciona a partir del portal desarrollado en la Actividad 6. Busca facilitar el acceso a oportunidades formativas y el seguimiento autónomo del aprendizaje mediante una interfaz adaptable, consistente y accesible.
+
+**Objetivo general:** construir un front-end educativo aplicando los principios de accesibilidad WCAG 2.2 y diseño centrado en el usuario.
+
+**Objetivos específicos:**
 
-En pantallas pequeñas, los enlaces se agrupan
-mediante un menú hamburguesa.
+- Implementar seis pantallas clave conectadas entre sí.
+- Incorporar opciones de personalización visual y navegación accesible.
+- Simular el registro, acceso, matriculación y seguimiento del aprendizaje.
+- Evaluar la interfaz mediante WAVE y pruebas manuales.
+- Publicar el prototipo mediante GitHub Pages.
+
+## 4. Público objetivo
+
+Docentes, estudiantes y profesionales interesados en competencias digitales, inteligencia artificial e innovación educativa, incluyendo personas con distintas necesidades de acceso e interacción.
+
+## 5. Pantallas del prototipo
+
+| Archivo | Pantalla | Funcionalidad |
+|---|---|---|
+| index.html | Inicio | Presentación, carrusel, recursos, preguntas frecuentes y contacto |
+| cursos.html | Catálogo | Seis cursos, búsqueda, filtros y mensajes de resultados |
+| login.html | Inicio de sesión | Validación y cuenta de demostración |
+| registro.html | Crear cuenta | Registro ficticio y retroalimentación de errores |
+| dashboard.html | Mi aprendizaje | Cursos matriculados, avance y actividades pendientes |
+| aula.html | Aula virtual | Matrícula, navegación por módulos y registro de progreso |
 
-Se incorpora código JavaScript para actualizar
-la opción activa y cerrar el menú móvil cuando
-se selecciona un enlace.
+## 6. Arquitectura y tecnologías
 
-### 7.2. Carrusel interactivo
+HTML5 proporciona la estructura semántica; CSS3 y Bootstrap 5.3.3 permiten el diseño adaptable y la personalización; JavaScript controla las interacciones y los datos de demostración. Se emplean Bootstrap Icons, Visual Studio Code, Live Server, GitHub y GitHub Pages.
 
-El portal incorpora tres diapositivas:
+```text
+Ciencia-Dinamica-WCAG22/
+├── index.html
+├── cursos.html
+├── login.html
+├── registro.html
+├── dashboard.html
+├── aula.html
+├── css/
+│   ├── styles.css
+│   ├── accesibilidad.css
+│   └── plataforma.css
+├── js/
+│   ├── script.js
+│   ├── accesibilidad.js
+│   └── plataforma.js
+└── README.md
+```
 
-1. Bienvenida a Ciencia Dinámica.
-2. Inteligencia artificial en la educación.
-3. Innovación y competencias digitales.
+## 7. Flujo de navegación
 
-El carrusel incluye:
+```mermaid
+flowchart TD
+ A[Inicio] --> B[Catálogo de cursos]
+ A --> C[Inicio de sesión]
+ C --> D[Crear cuenta]
+ D --> C
+ C --> E[Mi aprendizaje]
+ B --> F[Aula virtual]
+ E --> F
+ F --> G[Matrícula y módulos]
+ G --> E
+```
 
-- Reproducción automática.
-- Intervalo de seis segundos.
-- Controles anterior y siguiente.
-- Indicadores de posición.
-- Botón para pausar y reanudar la reproducción.
+El acceso a las funciones de estudiante se simula mediante una sesión local. El aula permite incorporar cursos y actualizar el avance reflejado en Mi aprendizaje.
 
-### 7.3. Catálogo de cursos
+## 8. Accesibilidad y WCAG 2.2
 
-Se presentan tres propuestas formativas:
+El proyecto toma como referencia los cuatro principios de WCAG 2.2: perceptible, operable, comprensible y robusto. La siguiente matriz relaciona características implementadas con criterios pertinentes; no equivale a una auditoría exhaustiva de conformidad AA.
 
-- Competencia Digital Docente.
-- Tutoría Académica con IA.
-- Gamificación Educativa.
+| Principio | Criterios de referencia | Aplicación en el prototipo |
+|---|---|---|
+| Perceptible | 1.3.1, 1.4.1, 1.4.3 | Estructura semántica, etiquetas, indicadores textuales y contraste |
+| Perceptible | 1.4.4, 1.4.10, 1.4.11 | Ampliación de texto, diseño adaptable y controles distinguibles |
+| Operable | 2.1.1, 2.2.2, 2.4.7 | Navegación por teclado, pausa del carrusel y foco visible |
+| Operable | 2.4.11, 2.5.8 | Medidas para evitar ocultamiento del foco y facilitar interacción con controles |
+| Comprensible | 3.1.1, 3.3.1, 3.3.2, 3.3.3 | Idioma español, etiquetas, instrucciones y mensajes de error |
+| Comprensible | 3.3.8 | Posibilidad de pegar contraseñas y usar credenciales de demostración |
+| Robusto | 4.1.2, 4.1.3 | Atributos ARIA, nombres accesibles y mensajes de estado |
 
-Cada curso se presenta mediante una tarjeta
-que contiene iconografía, descripción, categoría
-y un botón de información.
+### Panel de accesibilidad
 
-### 7.4. Ventanas modales
+- Modo oscuro.
+- Alto contraste.
+- Tamaño del texto entre 100 % y 200 %.
+- Resaltado de enlaces.
+- Reducción de movimiento y pausa del carrusel.
+- Restablecimiento de preferencias.
+- Persistencia de preferencias en el navegador.
 
-Cada tarjeta permite abrir una ventana modal
-con información detallada sobre el curso.
+Estas opciones complementan la accesibilidad base de la interfaz; no sustituyen el cumplimiento de los criterios WCAG.
 
-Las ventanas incluyen:
+## 9. Cuenta de demostración
 
-- Título.
-- Descripción.
-- Contenidos propuestos.
-- Alertas informativas.
-- Botones de cierre.
-- Acceso a la sección de contacto.
+- Correo: `estudiante@ejemplo.com`
+- Contraseña: `Demo2026!`
 
-### 7.5. Recursos educativos
+También se puede crear un perfil ficticio desde la pantalla de registro, utilizando los datos de prueba disponibles. No se deben introducir credenciales personales.
 
-Se incorporan enlaces hacia plataformas y
-fuentes de información educativa y tecnológica:
+## 10. Evaluación automatizada con WAVE
 
-- Bootstrap.
-- MDN Web Docs.
-- W3C Web Accessibility Initiative.
-- Moodle.
-- Canva.
+Resultados de las capturas de evaluación local realizadas durante el desarrollo:
 
-Los recursos se organizan mediante el componente
-List Group de Bootstrap.
+| Pantalla | Errores | Errores de contraste | Alertas | AIM Score |
+|---|---:|---:|---:|---:|
+| Inicio | 0 | 0 | 2 | 10/10 |
+| Catálogo | 0 | 0 | 1 | 10/10 |
+| Inicio de sesión | 0 | 0 | 1 | 10/10 |
+| Registro | 0 | 0 | 3 | 10/10 |
+| Mi aprendizaje | 0 | 0 | 1 | 10/10 |
+| Aula virtual | 0 | 0 | 2 | 10/10 |
+| Total | 0 | 0 | 10 | — |
 
-### 7.6. Preguntas frecuentes
+En la evaluación inicial de Inicio se identificaron dos errores de contraste asociados a los textos ocultos de los controles del carrusel. Se incorporaron nombres accesibles mediante `aria-label` y la evaluación posterior no detectó esos errores. Las alertas restantes corresponden principalmente a enlaces redundantes y posibles encabezados; requieren revisión contextual.
 
-Se implementa un acordeón con cinco preguntas
-frecuentes relacionadas con Ciencia Dinámica.
+El AIM Score de WAVE no representa un porcentaje de cumplimiento de WCAG ni una certificación de accesibilidad.
 
-El componente permite expandir y contraer
-respuestas, manteniendo una sola sección
-abierta a la vez.
+## 11. Pruebas manuales y funcionales
 
-### 7.7. Formulario de contacto
+Durante el desarrollo se realizaron pruebas manuales con resultados favorables reportados por el autor. Las evidencias incluyen navegación por teclado con foco visible, personalización visual, ampliación del texto al 200 %, búsqueda con y sin resultados, validación del registro e inicio de sesión, matriculación y actualización del progreso.
 
-El formulario incorpora:
+En una prueba del aula se completó uno de tres módulos (33 %). Tras añadir un cuarto curso, el panel presentó cuatro cursos matriculados, un módulo completado, 8 % de avance general y once actividades pendientes, coherentes con un total de doce módulos.
 
-- Nombres y apellidos.
-- Correo electrónico.
-- Teléfono opcional.
-- Curso de interés.
-- Mensaje de hasta 500 caracteres.
-- Casilla de consentimiento.
-- Botón de envío simulado.
-- Botón de limpieza.
+La página de inicio publicada se visualizó tanto en un ordenador como en un teléfono móvil real. La evaluación automatizada corresponde al entorno local; una auditoría completa del sitio publicado, con tecnologías de asistencia y múltiples estados de interacción, queda como mejora futura.
 
-La validación se realiza mediante HTML5 y
-JavaScript, utilizando los estilos de Bootstrap.
+## 12. Ejecución local
 
-El sistema muestra mensajes de error cuando
-los datos no cumplen los requisitos y una
-alerta de confirmación cuando son válidos.
+1. Descargar el repositorio mediante **Code > Download ZIP**, o clonarlo:
 
-IMPORTANTE: el formulario corresponde a una
-demostración académica. No realiza envíos
-reales ni almacena información en una base
-de datos.
+   ```bash
+   git clone https://github.com/AbeTheV/Ciencia-Dinamica-WCAG22.git
+   ```
 
-## 8. Identidad visual
+2. Abrir la carpeta del proyecto en Visual Studio Code.
+3. Ejecutar `index.html` mediante Live Server.
+4. Explorar el catálogo y utilizar la cuenta de demostración.
 
-La interfaz fue personalizada mediante una
-hoja de estilos CSS independiente.
+Se recomienda conexión a Internet para cargar las dependencias externas.
 
-### Paleta de colores
+## 13. Alcance y limitaciones
 
-| Color | Código hexadecimal |
-|---|---|
-| Rojo primario | #B74650 |
-| Rojo oscuro | #96333D |
-| Azul oscuro | #141827 |
-| Azul complementario | #263550 |
-| Fondo claro | #F8F9FC |
-| Blanco | #FFFFFF |
+El proyecto es un prototipo académico de front-end. El registro, la autenticación, las matrículas y el progreso son simulaciones locales. No existe autenticación segura de servidor, base de datos remota ni envío real de mensajes. Los contenidos y duraciones de los cursos son ilustrativos. No debe utilizarse para gestionar datos personales reales.
 
-### Características del diseño
+## 14. Mejoras futuras
 
-- Fondos degradados.
-- Bordes redondeados.
-- Sombras suaves.
-- Tipografía sans-serif.
-- Transiciones visuales.
-- Efectos de interacción.
-- Jerarquía de títulos.
-- Indicadores visuales de foco.
-- Espaciado consistente.
-- Adaptación a pantallas pequeñas.
+- Integración con servicios de autenticación y almacenamiento seguro.
+- Desarrollo de contenidos formativos completos.
+- Evaluación con lectores de pantalla y usuarios con discapacidad.
+- Auditoría integral de criterios WCAG 2.2 AA en todas las pantallas y estados.
+- Integración con un entorno de aprendizaje real.
 
-## 9. Diseño responsivo
+## 15. Referencias técnicas
 
-El portal utiliza el sistema de cuadrícula
-de doce columnas de Bootstrap.
+- [W3C — Web Content Accessibility Guidelines 2.2](https://www.w3.org/TR/WCAG22/)
+- [WebAIM — WAVE](https://wave.webaim.org/)
+- [Bootstrap 5.3](https://getbootstrap.com/docs/5.3/)
+- [MDN Web Docs](https://developer.mozilla.org/)
+- [GitHub Pages](https://docs.github.com/en/pages)
 
-Para las tarjetas de cursos se aplican las clases:
+## 16. Autor
 
-    col-12 col-md-6 col-lg-4
+**Abrahan Isaac Velásquez Ferrín** — Universidad Técnica de Manabí, 2026.
 
-Su comportamiento esperado es:
-
-| Ancho de pantalla | Tarjetas por fila |
-|---|---|
-| Menor de 768 px | 1 |
-| Desde 768 hasta menos de 992 px | 2 |
-| Desde 992 px | 3 |
-
-También se incorporan media queries propias
-para optimizar la visualización del carrusel,
-la navegación, los recursos y el formulario.
-
-Se realizaron pruebas iniciales mediante el
-modo de diseño responsivo de Mozilla Firefox,
-incluyendo las dimensiones:
-
-- Teléfono móvil: 320 x 480 px.
-- Tableta: 820 x 1180 px.
-- Computadora: visualización de escritorio.
-
-Las pruebas iniciales permitieron identificar
-oportunidades de mejora en pantallas pequeñas
-y plantear ajustes adicionales de CSS y JavaScript.
-
-## 10. Principios de interacción humano-computador
-
-### Usabilidad
-
-La interfaz presenta una navegación clara,
-componentes reconocibles y una organización
-estructurada de la información.
-
-### Consistencia
-
-Se mantiene una identidad visual uniforme
-mediante colores, tipografía y estilos
-reutilizables.
-
-### Retroalimentación
-
-El sistema proporciona respuestas visuales
-mediante alertas, mensajes de validación
-y estados de los componentes.
-
-### Prevención de errores
-
-El formulario incorpora mecanismos de
-validación de campos obligatorios, formatos
-y longitud de los mensajes.
-
-### Accesibilidad
-
-Se incorporan buenas prácticas como:
-
-- Etiquetas asociadas a los campos.
-- Atributos ARIA.
-- Controles identificables.
-- Indicadores de foco.
-- Navegación mediante teclado.
-- Control de reproducción del carrusel.
-- Preferencias de movimiento reducido
-  para las transiciones CSS.
-
-Estas medidas favorecen la accesibilidad,
-aunque no constituyen una certificación
-formal de cumplimiento de WCAG.
-
-## 11. Instalación y ejecución
-
-### Requisitos
-
-- Navegador web moderno.
-- Conexión a Internet para cargar Bootstrap
-  y Bootstrap Icons mediante CDN.
-- Visual Studio Code, recomendado.
-- Extensión Live Server, opcional.
-
-### Procedimiento
-
-1. Descargar o descomprimir el proyecto.
-2. Abrir la carpeta en Visual Studio Code.
-3. Seleccionar el archivo index.html.
-4. Ejecutar la opción Open with Live Server.
-5. Acceder a la dirección local:
-
-       http://127.0.0.1:5500/index.html
-
-También es posible abrir directamente
-index.html desde el explorador de archivos.
-
-No se requiere instalar Node.js, configurar
-una base de datos ni utilizar un servidor
-de procesamiento.
-
-## 12. Pruebas funcionales
-
-Durante el desarrollo se recopilaron
-evidencias de las siguientes pruebas:
-
-| Prueba | Resultado observado |
-|---|---|
-| Carga de Bootstrap | Correcta |
-| Visualización de la interfaz | Correcta |
-| Carrusel | Diapositivas visualizadas |
-| Tarjetas de cursos | Correcta |
-| Modal de Competencia Digital Docente | Apertura correcta |
-| Modal de Tutoría Académica con IA | Apertura correcta |
-| Modal de Gamificación Educativa | Apertura correcta |
-| Recursos educativos | Visualización correcta |
-| Acordeón | Expansión y contracción correctas |
-| Formulario vacío | Mensajes de error |
-| Formulario con datos válidos | Confirmación correcta |
-| Contador de caracteres | Actualización visible |
-| Restablecimiento tras validación | Correcto |
-| Personalización CSS | Correcta |
-| Diseño responsivo | Pruebas iniciales realizadas |
-
-Las capturas de pantalla del proceso y
-los resultados se incorporan como evidencias
-en el informe académico correspondiente.
-
-## 13. Limitaciones
-
-- El portal es un prototipo académico front-end.
-- No incorpora autenticación de usuarios.
-- No utiliza una base de datos.
-- El formulario no realiza envíos reales.
-- No implementa inscripciones ni pagos.
-- Los cursos presentados son propuestas
-  informativas dentro del prototipo.
-- Las dependencias CDN requieren conexión
-  a Internet para su carga inicial.
-- No se ha realizado una auditoría integral
-  de accesibilidad, seguridad o rendimiento.
-
-## 14. Posibles mejoras futuras
-
-- Integración con una plataforma Moodle.
-- Incorporación de autenticación de usuarios.
-- Implementación de una base de datos.
-- Desarrollo de un catálogo dinámico de cursos.
-- Gestión de inscripciones.
-- Emisión de certificados.
-- Integración de servicios de mensajería.
-- Incorporación de imágenes institucionales.
-- Evaluación formal de usabilidad.
-- Auditoría de accesibilidad WCAG.
-- Publicación en un servidor web.
-
-## 15. Referencias y documentación
-
-- Bootstrap. Documentación oficial.
-  https://getbootstrap.com/docs/5.3/
-
-- Bootstrap. Grid System.
-  https://getbootstrap.com/docs/5.3/layout/grid/
-
-- Bootstrap. Accessibility.
-  https://getbootstrap.com/docs/5.3/getting-started/accessibility/
-
-- Bootstrap Icons.
-  https://icons.getbootstrap.com/
-
-- MDN Web Docs.
-  https://developer.mozilla.org/es/
-
-- World Wide Web Consortium. WCAG 2.2.
-  https://www.w3.org/TR/WCAG22/
-
-## 16. Conclusiones
-
-El desarrollo del portal Ciencia Dinámica
-permite aplicar los fundamentos de Bootstrap
-en la construcción de una interfaz gráfica
-web interactiva y responsiva.
-
-La utilización de componentes reutilizables
-facilita la organización y el desarrollo de
-interfaces, mientras que la personalización
-mediante CSS permite establecer una identidad
-visual propia.
-
-La incorporación de JavaScript complementa
-las funcionalidades del framework y permite
-implementar mecanismos de interacción,
-validación y retroalimentación.
-
-El proyecto constituye una demostración
-académica de la aplicación de tecnologías
-front-end y principios de interacción
-humano-computador.
-
-## 17. Autor
-
-Abrahan Isaac Velásquez Ferrín
-
-Estudiante de Tecnologías de la Información
-Universidad Técnica de Manabí
-
-Proyecto académico - 2026.
-
----
-
-Ciencia Dinámica
-
-Educación, Ciencia, Tecnología e Innovación.
+Proyecto académico: Ciencia Dinámica 2.0 — Educación, ciencia, tecnología e inclusión.
